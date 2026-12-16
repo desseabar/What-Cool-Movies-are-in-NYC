@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T06:56:48.982584",
+  "fetched_at": "2026-12-16T22:08:14.516136",
   "movies": [
     {
       "title": "2001: A Space Odyssey",
@@ -244,13 +244,13 @@
           "date": "2027-01-26",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/alien",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-01-26",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/alien",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -410,13 +410,13 @@
           "date": "2027-01-04",
           "time": "8:30 PM",
           "url": "https://drafthouse.com/nyc/show/livestream-q-a-artificial",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-04",
           "time": "8:30 PM",
           "url": "https://drafthouse.com/nyc/show/livestream-q-a-artificial",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-07",
@@ -440,13 +440,13 @@
           "date": "2027-01-07",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-07",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-07",
@@ -596,13 +596,13 @@
           "date": "2027-01-09",
           "time": "9:45 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-09",
           "time": "9:45 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-09",
@@ -650,13 +650,13 @@
           "date": "2027-01-10",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-10",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/artificial",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-10",
@@ -786,7 +786,7 @@
           "date": "2026-12-18",
           "time": "5:20 PM",
           "url": "https://nitehawkcinema.com/prospectpark/purchase/24965516/",
-          "label": ""
+          "label": "Sold out"
         },
         {
           "date": "2026-12-18",
@@ -1445,13 +1445,13 @@
           "date": "2027-03-29",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/boogie-nights",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-03-29",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/boogie-nights",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -1511,13 +1511,13 @@
           "date": "2027-01-28",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/cameron-winter-at-carnegie-hall",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-28",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/cameron-winter-at-carnegie-hall",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-29",
@@ -1605,13 +1605,13 @@
           "date": "2027-02-01",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/movie-party-chicago",
-          "label": "Movie Parties \u00b7 Staten Island"
+          "label": "Movie Parties \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-02-01",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/movie-party-chicago",
-          "label": "Movie Parties \u00b7 Lower Manhattan"
+          "label": "Movie Parties \u00b7 Staten Island"
         }
       ],
       "show_dates": [
@@ -2504,6 +2504,31 @@
       "letterboxd_rating": ""
     },
     {
+      "title": "Everytime",
+      "theater": "IFC Center",
+      "url": "https://www.ifccenter.com/films/everytime/",
+      "status": "Coming Soon",
+      "opens": "February 12",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592651~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+      "year": "2026",
+      "director": "Sandra Wollner",
+      "cast": "Brigit Minichmayr, Lotte Shirin Keiling, Tristan Lopez, Carla H\u00fcttermann Brigit Minichmayr, Lotte S",
+      "country": "Austria, Germany",
+      "showtimes": [],
+      "show_dates": [
+        "2027-02-12"
+      ],
+      "date_start": "2027-02-12",
+      "date_end": "2027-02-12",
+      "description": "Official German entry, Academy Awards\n\nUn Certain Regard Award, Cannes Film Festival\n\nAfter suffering a shocking tragedy, a mother, daughter, and teenage boy embark on a trip to Tenerife, hoping to recreate a family holiday that never happened, only to find that under a strange new sun, the past, present, and future begin to overlap.\n\n\u201cA standout of shattering proportions.\u201d \u2013 The Daily Beast\n\nRegular engagement begins February 12, 2027.",
+      "notes": [
+        "Tue Dec 1: Sneak preview + Q&A w/ director Sandra Wollner after 6:30 show!"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/5/1/8/9/4/7/1518947-everytime-0-460-0-690-crop.jpg?v=5980567fe9",
+      "letterboxd_url": "https://letterboxd.com/film/everytime/",
+      "letterboxd_rating": "3.8"
+    },
+    {
       "title": "Extreme Prejudice",
       "theater": "Alamo Drafthouse NYC",
       "url": "https://drafthouse.com/nyc/show/extreme-prejudice",
@@ -2705,13 +2730,13 @@
           "date": "2027-03-17",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/gattaca",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-03-17",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/gattaca",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         }
       ],
       "show_dates": [
@@ -2741,13 +2766,13 @@
           "date": "2027-01-14",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/get-carter-1971",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-01-14",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/get-carter-1971",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -2986,13 +3011,13 @@
           "date": "2027-01-16",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/hard-times",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-16",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/hard-times",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-16",
@@ -3285,13 +3310,13 @@
           "date": "2026-12-24",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-24",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-24",
@@ -3303,13 +3328,13 @@
           "date": "2026-12-24",
           "time": "3:30 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-24",
           "time": "3:30 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-24",
@@ -3333,13 +3358,13 @@
           "date": "2026-12-25",
           "time": "8:15 AM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
           "time": "8:15 AM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
@@ -3381,13 +3406,13 @@
           "date": "2026-12-25",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-25",
@@ -3501,13 +3526,13 @@
           "date": "2026-12-27",
           "time": "8:15 AM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
           "time": "8:15 AM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-27",
@@ -3609,13 +3634,13 @@
           "date": "2026-12-28",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-28",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-28",
@@ -3687,13 +3712,13 @@
           "date": "2026-12-29",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-29",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/jumanji-open-world",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-29",
@@ -4174,6 +4199,39 @@
       "letterboxd_rating": "3.8"
     },
     {
+      "title": "Letty Lynton",
+      "theater": "Paris Theater",
+      "url": "https://www.paristheaternyc.com/film/letty-lynton-paris",
+      "status": "Coming Soon",
+      "opens": "January 10",
+      "booking_url": "",
+      "year": "1932",
+      "director": "Clarence Brown",
+      "cast": "Joan Crawford, Robert Montgomery, Nils Asther",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-10",
+          "time": "2:15 PM",
+          "url": "https://tickets.paristheaternyc.com/order/showtimes/2001-3404/seats",
+          "label": "Intro"
+        }
+      ],
+      "show_dates": [
+        "2027-01-10"
+      ],
+      "date_start": "2027-01-10",
+      "date_end": "2027-01-10",
+      "description": "In LETTY LYNTON, socialite Letty flees her possessive lover (Nils Asther) and falls for a wealthy American (Robert Montgomery). The drama that follows was inspired by a real-life 19th century scandal in Scotland that inspired books, theater and film, including this 1932 smash-hit adaptation from MGM of a 1931 novel. However, the creators of a contemporary play based on the same story sued claiming copyright infringement, and the film was pulled from circulation in 1936. Now, all legal impediments have been cleared, and the film returns to the screen gloriously restored by Warner Brothers.",
+      "notes": [
+        "Presented in 35mm",
+        "LETTY LYNTON | 35mm print, Introduced by David Stenn"
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMGQ0MTU4ZWEtYWQ5YS00NDU5LWI5NDctYTA3ZTNmNmViOTk5XkEyXkFqcGc@._V1_UX460_.jpg",
+      "letterboxd_url": "",
+      "letterboxd_rating": ""
+    },
+    {
       "title": "Light Pillar",
       "theater": "IFC Center",
       "url": "https://www.ifccenter.com/films/light-pillar/",
@@ -4543,7 +4601,7 @@
           "date": "2026-12-31",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/mars-attacks",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-31",
@@ -4555,7 +4613,7 @@
           "date": "2026-12-31",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/mars-attacks",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         }
       ],
       "show_dates": [
@@ -4895,13 +4953,13 @@
           "date": "2026-12-25",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
@@ -4979,13 +5037,13 @@
           "date": "2026-12-26",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-26",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-26",
@@ -5063,13 +5121,13 @@
           "date": "2026-12-27",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-27",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
@@ -5159,13 +5217,13 @@
           "date": "2026-12-28",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-28",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-28",
@@ -5237,13 +5295,13 @@
           "date": "2026-12-29",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-29",
@@ -5273,13 +5331,13 @@
           "date": "2026-12-29",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-29",
@@ -5327,13 +5385,13 @@
           "date": "2026-12-30",
           "time": "2:45 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-30",
           "time": "2:45 PM",
           "url": "https://drafthouse.com/nyc/show/mr-irrelevant",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-30",
@@ -5485,6 +5543,36 @@
       "letterboxd_rating": "4.2"
     },
     {
+      "title": "My Undesirable Friends: Part II \u2014 Exile",
+      "theater": "BAM",
+      "url": "https://www.bam.org/film/2027/my-undesirable-friends2",
+      "status": "Coming Soon",
+      "opens": "January 23",
+      "booking_url": "",
+      "year": "2026",
+      "director": "Julia Loktev",
+      "cast": "Anna Nemzer, Ksenia Mironova",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-23",
+          "time": "2:00 PM",
+          "url": "https://commerce.bam.org/booking/production/60370",
+          "label": ""
+        }
+      ],
+      "show_dates": [
+        "2027-01-23"
+      ],
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "description": "In this follow-up to My Undesirable Friends: Part I \u2014 Last Air in Moscow , a community of journalists is forced into exile when Russia shuts down independent media following its invasion of Ukraine. Directed by Julia Loktev, the film follows these sharp-witted women and men over four years and across a dozen countries as they continue reporting the truth about their country\u2019s war, while navigating displacement, uncertainty, and the meaning of home when returning is no longer an option. The screening will be followed by a talkback with director Julia Loktev and three of the journalists featured in the film: Elena Kostyuchenko, Iana Kuchina, and Ksenia Mironova. The conversation will be moderated by Mark Krotov, n+1 co-editor and publisher. Presented by Hawthornden Foundation",
+      "notes": [],
+      "poster": "https://m.media-amazon.com/images/M/MV5BZmU1Mzk2ODgtZDkzNS00MjMwLTg4ZjItNmVmZTk3ZTIzMGIyXkEyXkFqcGc@._V1_UX460_.jpg",
+      "letterboxd_url": "",
+      "letterboxd_rating": ""
+    },
+    {
       "title": "Narnia: The Magician\u2019s Nephew",
       "theater": "Nitehawk (Prospect Park)",
       "url": "https://nitehawkcinema.com/prospectpark/movies/narnia-the-magicians-nephew/",
@@ -5546,7 +5634,7 @@
           "date": "2027-01-10",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track",
-          "label": "Drafthouse Recommends \u00b7 Downtown Brooklyn"
+          "label": "Drafthouse Recommends \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-01-10",
@@ -5558,7 +5646,7 @@
           "date": "2027-01-10",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the-commentary-track",
-          "label": "Drafthouse Recommends \u00b7 Lower Manhattan"
+          "label": "Drafthouse Recommends \u00b7 Downtown Brooklyn"
         }
       ],
       "show_dates": [
@@ -5843,11 +5931,10 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
+        "2026-12-23"
       ],
       "date_start": "2026-12-18",
-      "date_end": "2026-12-24",
+      "date_end": "2026-12-23",
       "description": "South Korea's official selection for International Feature Film at the 99th Academy Awards\u00ae\n\nWinner - Silver Lion, Grand Jury Prize, Venice Film Festival\n\nA story of two married couples \u2014 a laid-off worker and his spouse and a documentary filmmaker and her spouse \u2014 crossing paths to film a documentary and facing their different lives and hidden desires.\n\nMini-posters available for ticketholders, while supplies last!",
       "notes": [],
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-460-0-690-crop.jpg?v=74d3cd22dc",
@@ -6007,13 +6094,13 @@
           "date": "2027-01-31",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/red-heat",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-31",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/red-heat",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-31",
@@ -6055,13 +6142,13 @@
           "date": "2026-12-21",
           "time": "7:15 PM",
           "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-red-rocket",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "7:15 PM",
           "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-red-rocket",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         }
       ],
       "show_dates": [
@@ -6173,6 +6260,45 @@
       "description": "Three estranged siblings reunite in their hometown after the death of their father and set out to scatter his ashes at his favorite spot on a remote river. But when their boat breaks down, the trip devolves into a waking nightmare. Stranded miles from help with no cell service, they soon realize they\u2019re being stalked by a faceless killer who has emerged from the woods. To survive the night, the siblings must put their long-standing grudges aside and fight together against a ruthless, almost mythic terror.",
       "notes": [],
       "poster": "",
+      "letterboxd_url": "",
+      "letterboxd_rating": ""
+    },
+    {
+      "title": "Sansho the Bailiff",
+      "theater": "Nitehawk (Prospect Park)",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/sansho-the-bailiff/",
+      "status": "Coming Soon",
+      "opens": "January 30",
+      "booking_url": "",
+      "year": "1954",
+      "director": "Kenji Mizoguchi",
+      "cast": "Kinuyo Tanaka, Yoshiaki Hanayagi, Ky\u014dko Kagawa, Eitar\u014d Shind\u014d",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-30",
+          "time": "11:00 AM",
+          "url": "https://nitehawkcinema.com/prospectpark/purchase/25349953/",
+          "label": ""
+        },
+        {
+          "date": "2027-01-31",
+          "time": "11:00 AM",
+          "url": "https://nitehawkcinema.com/prospectpark/purchase/25349954/",
+          "label": ""
+        }
+      ],
+      "show_dates": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "description": "When an idealistic governor disobeys the reigning feudal lord, he is cast into exile, his wife and children left to fend for themselves and eventually wrenched apart by vicious slave traders. Under Kenji Mizoguchi\u2019s dazzling direction, this classic Japanese story became one of cinema\u2019s greatest masterpieces, a monumental, empathetic expression of human resilience in the face of evil.",
+      "notes": [
+        "Presented in 35mm"
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BODAxZDk2YjctYTE0Ny00MzBjLWJlOWEtNjhkMWQ2NmU4ZTY3XkEyXkFqcGc@._V1_UX460_.jpg",
       "letterboxd_url": "",
       "letterboxd_rating": ""
     },
@@ -6365,13 +6491,13 @@
           "date": "2027-01-13",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/society",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-01-13",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/society",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -6447,13 +6573,13 @@
           "date": "2027-01-11",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/southern-comfort",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-11",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/southern-comfort",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-01-11",
@@ -6723,7 +6849,7 @@
       "year": "2027",
       "director": "Leah Nelson",
       "cast": "Abbi Jacobson, Seth Rogen, Bryan Cranston, Julia Louis-Dreyfus, Pamela Adlon, Beanie Feldstein, Sarah Silverman",
-      "country": "",
+      "country": "USA",
       "showtimes": [],
       "show_dates": [
         "2027-01-22"
@@ -6732,6 +6858,32 @@
       "date_end": "2027-01-22",
       "description": "Sarah leaves her exciting life as an activist and artist in 90s San Francisco to return to the small, conservative hometown she fled when Alzheimer\u2019s begins to erode her mother\u2019s vibrant personality. Forced to grow up quickly, she juggles a new relationship, long-held career ambitions, and an eccentric family she literally follows to Mexico and back in a last-ditch effort to make them take the situation seriously. Confronting a disorienting reality she can\u2019t control, Sarah must find her footing \u2014 learning to accept her mother\u2019s decline and the imperfect beauty of her family \u2014 in order to become the daughter they need.",
       "notes": [],
+      "poster": "https://m.media-amazon.com/images/M/MV5BOWM5ZThmMDMtMWE1OS00YjJiLWIxMWMtODQ4ZTAwNmRkNDI2XkEyXkFqcGc@._V1_UX460_.jpg",
+      "letterboxd_url": "",
+      "letterboxd_rating": ""
+    },
+    {
+      "title": "Tangles",
+      "theater": "IFC Center",
+      "url": "https://www.ifccenter.com/films/tangles/",
+      "status": "Coming Soon",
+      "opens": "January 15",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592651~8722a542-64c1-4c0b-af02-c3e8a239d769& ",
+      "year": "2027",
+      "director": "Leah Nelson",
+      "cast": "Bryan Cranston, Seth Rogen, Julia Louis-Dreyfus, Sarah Silverman, Beanie Feldstein",
+      "country": "USA",
+      "showtimes": [],
+      "show_dates": [
+        "2027-01-15"
+      ],
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-15",
+      "description": "Julia Louis-Dreyfus, Sarah Silverman, Abbi Jacobson, Seth Rogen and Bryan Cranston voice a family struggling with their mother\u2019s Alzheimer\u2019s diagnosis in this deeply moving, animated adaptation of Sarah Leavitt\u2019s acclaimed graphic novel.\n\nRegular engagement begins January 15th, 2027\n\nMon 23: Sneak preview + extended intro by Abbi Jacobson at 8:40!",
+      "notes": [
+        "Mon Nov 23: Sneak preview + Q&A w/ Abbi Jacobson at 6:30!",
+        "Fri Nov 27: Q&A w/ Bryan Cranston at 1:30 & 2:05 shows!"
+      ],
       "poster": "https://m.media-amazon.com/images/M/MV5BOWM5ZThmMDMtMWE1OS00YjJiLWIxMWMtODQ4ZTAwNmRkNDI2XkEyXkFqcGc@._V1_UX460_.jpg",
       "letterboxd_url": "",
       "letterboxd_rating": ""
@@ -7018,13 +7170,13 @@
           "date": "2026-12-22",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -7036,13 +7188,13 @@
           "date": "2026-12-22",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -7060,13 +7212,13 @@
           "date": "2026-12-22",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -7078,13 +7230,13 @@
           "date": "2026-12-22",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
@@ -7102,13 +7254,13 @@
           "date": "2026-12-23",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -7138,13 +7290,13 @@
           "date": "2026-12-23",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -7156,13 +7308,13 @@
           "date": "2026-12-23",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-24",
@@ -7192,13 +7344,13 @@
           "date": "2026-12-24",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-24",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-24",
@@ -7240,13 +7392,13 @@
           "date": "2026-12-25",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
@@ -7258,13 +7410,13 @@
           "date": "2026-12-25",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
@@ -7282,13 +7434,13 @@
           "date": "2026-12-25",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-25",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
@@ -7318,13 +7470,13 @@
           "date": "2026-12-26",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-26",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-26",
@@ -7414,13 +7566,13 @@
           "date": "2026-12-27",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-27",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
@@ -7438,13 +7590,13 @@
           "date": "2026-12-27",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-27",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
@@ -7510,13 +7662,13 @@
           "date": "2026-12-28",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-28",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-28",
@@ -7540,13 +7692,13 @@
           "date": "2026-12-29",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-29",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
@@ -7558,13 +7710,13 @@
           "date": "2026-12-29",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-29",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
@@ -7582,13 +7734,13 @@
           "date": "2026-12-29",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
           "time": "6:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-angry-birds-movie-3",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-29",
@@ -8212,13 +8364,13 @@
           "date": "2026-12-25",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-25",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-26",
@@ -8278,13 +8430,13 @@
           "date": "2026-12-26",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-26",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
@@ -8344,13 +8496,13 @@
           "date": "2026-12-27",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-27",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-28",
@@ -8578,13 +8730,13 @@
           "date": "2027-01-01",
           "time": "4:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-01",
           "time": "4:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-01",
@@ -8722,13 +8874,13 @@
           "date": "2027-01-03",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-03",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-debut",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -8774,13 +8926,13 @@
           "date": "2027-01-24",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-driver",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-24",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-driver",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         }
       ],
       "show_dates": [
@@ -8991,12 +9143,6 @@
           "date": "2027-01-24",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2027-01-24",
-          "time": "7:00 PM",
-          "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
           "label": "Staten Island"
         },
         {
@@ -9004,6 +9150,12 @@
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
           "label": "Lower Manhattan"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "7:00 PM",
+          "url": "https://drafthouse.com/nyc/show/a24-x-alamo-cinema-club-mandatory-bundle-the-green-knight",
+          "label": "Downtown Brooklyn"
         }
       ],
       "show_dates": [
@@ -9168,13 +9320,13 @@
           "date": "2027-01-17",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-long-riders",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2027-01-17",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-long-riders",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         }
       ],
       "show_dates": [
@@ -9267,13 +9419,13 @@
           "date": "2027-01-28",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Lower Manhattan"
+          "label": "20th anniversary \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2027-01-28",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Downtown Brooklyn"
+          "label": "20th anniversary \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-01-28",
@@ -9315,25 +9467,25 @@
           "date": "2027-01-29",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Lower Manhattan"
+          "label": "20th anniversary \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2027-01-29",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Downtown Brooklyn"
-        },
-        {
-          "date": "2027-01-29",
-          "time": "6:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Downtown Brooklyn"
+          "label": "20th anniversary \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-01-29",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
           "label": "20th anniversary \u00b7 Lower Manhattan"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "6:00 PM",
+          "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
+          "label": "20th anniversary \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2027-01-29",
@@ -9351,13 +9503,13 @@
           "date": "2027-01-30",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Lower Manhattan"
+          "label": "20th anniversary \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2027-01-30",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Downtown Brooklyn"
+          "label": "20th anniversary \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-01-30",
@@ -9375,13 +9527,13 @@
           "date": "2027-01-30",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Lower Manhattan"
+          "label": "20th anniversary \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2027-01-30",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/the-prestige-20th-anniversary",
-          "label": "20th anniversary \u00b7 Downtown Brooklyn"
+          "label": "20th anniversary \u00b7 Lower Manhattan"
         },
         {
           "date": "2027-01-30",
@@ -10412,13 +10564,13 @@
           "date": "2026-12-25",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-25",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-25",
@@ -10718,7 +10870,7 @@
           "date": "2026-12-28",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-28",
@@ -10730,7 +10882,7 @@
           "date": "2026-12-28",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-28",
@@ -10814,12 +10966,6 @@
           "date": "2026-12-29",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "4:30 PM",
-          "url": "https://drafthouse.com/nyc/show/werwulf",
           "label": "Staten Island"
         },
         {
@@ -10827,6 +10973,12 @@
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/werwulf",
           "label": "Lower Manhattan"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "4:30 PM",
+          "url": "https://drafthouse.com/nyc/show/werwulf",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-29",
@@ -11833,12 +11985,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://commerce.bam.org/booking/production/60191",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "7:10 PM",
           "url": "https://commerce.bam.org/booking/production/60192",
           "label": ""
@@ -11976,18 +12122,6 @@
       "cast": "Virginie Efira, Tao Okamoto, Ky\u014dz\u014d Nagatsuka, Kodai Kurosaki, Jean-Charles Clichet, Marie Bunel",
       "country": "France / Japan / Germany / Belgium",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "12:15 PM",
-          "url": "https://www.filmlinc.org/films/all-of-a-sudden/",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:00 PM",
-          "url": "https://www.filmlinc.org/films/all-of-a-sudden/",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "7:45 PM",
@@ -12430,25 +12564,25 @@
           "date": "2026-12-17",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "2:15 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
           "time": "2:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "2:15 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
@@ -12520,13 +12654,13 @@
           "date": "2026-12-17",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-17",
@@ -12562,25 +12696,25 @@
           "date": "2026-12-17",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn \u00b7 Sold out"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-17",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "9:30 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn \u00b7 Sold out"
         },
         {
           "date": "2026-12-17",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "9:30 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-17",
@@ -12592,25 +12726,25 @@
           "date": "2026-12-17",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "10:15 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
           "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "10:15 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
@@ -12664,13 +12798,13 @@
           "date": "2026-12-18",
           "time": "8:30 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
           "time": "8:30 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
@@ -12718,13 +12852,13 @@
           "date": "2026-12-18",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
@@ -12748,13 +12882,13 @@
           "date": "2026-12-18",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-18",
@@ -12802,13 +12936,13 @@
           "date": "2026-12-18",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
@@ -12832,13 +12966,13 @@
           "date": "2026-12-18",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
@@ -12880,6 +13014,12 @@
           "date": "2026-12-18",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "6:00 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
         },
         {
@@ -12887,12 +13027,6 @@
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "6:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
@@ -12964,13 +13098,13 @@
           "date": "2026-12-18",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
@@ -12988,12 +13122,6 @@
           "date": "2026-12-18",
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "11:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
         },
         {
@@ -13001,6 +13129,12 @@
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "11:00 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
@@ -13036,13 +13170,13 @@
           "date": "2026-12-19",
           "time": "8:30 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
           "time": "8:30 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
@@ -13168,13 +13302,13 @@
           "date": "2026-12-19",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn \u00b7 Sold out"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn \u00b7 Sold out"
         },
         {
           "date": "2026-12-19",
@@ -13186,13 +13320,13 @@
           "date": "2026-12-19",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
@@ -13210,13 +13344,13 @@
           "date": "2026-12-19",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
@@ -13312,13 +13446,13 @@
           "date": "2026-12-19",
           "time": "8:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan \u00b7 Sold out"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
           "time": "8:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan \u00b7 Sold out"
         },
         {
           "date": "2026-12-19",
@@ -13384,13 +13518,13 @@
           "date": "2026-12-19",
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-20",
@@ -13576,13 +13710,13 @@
           "date": "2026-12-20",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -13606,13 +13740,13 @@
           "date": "2026-12-20",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -13660,19 +13794,19 @@
           "date": "2026-12-20",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn \u00b7 Sold out"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "6:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "6:00 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -13750,13 +13884,13 @@
           "date": "2026-12-20",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
@@ -13774,7 +13908,7 @@
           "date": "2026-12-20",
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -13786,7 +13920,7 @@
           "date": "2026-12-20",
           "time": "11:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
@@ -13864,13 +13998,13 @@
           "date": "2026-12-21",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "12:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -13894,13 +14028,13 @@
           "date": "2026-12-21",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -13918,13 +14052,13 @@
           "date": "2026-12-21",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "2:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
@@ -13948,13 +14082,13 @@
           "date": "2026-12-21",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "3:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -13978,13 +14112,13 @@
           "date": "2026-12-21",
           "time": "5:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
           "time": "5:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
@@ -14014,17 +14148,11 @@
           "date": "2026-12-21",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
-          "time": "6:30 PM",
+          "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
         },
@@ -14033,6 +14161,12 @@
           "time": "6:30 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "6:30 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
@@ -14050,13 +14184,13 @@
           "date": "2026-12-21",
           "time": "8:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
           "time": "8:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -14068,12 +14202,6 @@
           "date": "2026-12-21",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "9:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
         },
         {
@@ -14081,6 +14209,12 @@
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "9:00 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
@@ -14104,13 +14238,13 @@
           "date": "2026-12-21",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
@@ -14188,6 +14322,12 @@
           "date": "2026-12-22",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "11:00 AM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
         },
         {
@@ -14195,12 +14335,6 @@
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "11:00 AM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -14290,13 +14424,13 @@
           "date": "2026-12-22",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
@@ -14338,13 +14472,13 @@
           "date": "2026-12-22",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
@@ -14356,13 +14490,13 @@
           "date": "2026-12-22",
           "time": "6:30 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "6:30 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -14398,13 +14532,13 @@
           "date": "2026-12-22",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
@@ -14428,18 +14562,12 @@
           "date": "2026-12-22",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "10:15 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
         },
         {
@@ -14450,15 +14578,21 @@
         },
         {
           "date": "2026-12-22",
-          "time": "10:45 PM",
+          "time": "10:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
           "time": "10:45 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:45 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
@@ -14476,12 +14610,18 @@
           "date": "2026-12-23",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:00 AM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
         },
         {
@@ -14492,9 +14632,9 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:00 AM",
+          "time": "10:30 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -14504,9 +14644,9 @@
         },
         {
           "date": "2026-12-23",
-          "time": "10:30 AM",
+          "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -14519,12 +14659,6 @@
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "11:00 AM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -14560,13 +14694,13 @@
           "date": "2026-12-23",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
@@ -14644,13 +14778,13 @@
           "date": "2026-12-23",
           "time": "5:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "5:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -14668,25 +14802,25 @@
           "date": "2026-12-23",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "6:30 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "6:30 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "6:30 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -14728,13 +14862,13 @@
           "date": "2026-12-23",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "9:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -14752,6 +14886,12 @@
           "date": "2026-12-23",
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "10:00 PM",
+          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Staten Island"
         },
         {
@@ -14759,12 +14899,6 @@
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
           "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-23",
-          "time": "10:00 PM",
-          "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -15202,13 +15336,13 @@
           "date": "2026-12-27",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-27",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-27",
@@ -15286,13 +15420,13 @@
           "date": "2026-12-28",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-28",
           "time": "6:00 PM",
           "url": "https://drafthouse.com/nyc/show/avengers-doomsday",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-28",
@@ -15755,7 +15889,7 @@
       ],
       "date_start": "",
       "date_end": "",
-      "description": "Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios' AVENGERS: DOOMSDAY. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they've ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe. See it in Infinity Vision, the way it's meant to be seen, on bigger, brighter, and more immersive screens.",
+      "description": "Post-credits scene is limited to Infinity Vision screenings (HDR by Barco and The Big Show) only.\n\nUniverses collide and the Multiverse Saga begins its final chapter in Marvel Studios' AVENGERS: DOOMSDAY. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything they've ever encountered. This epic film will lay the foundation for the future of the Marvel Cinematic Universe. See it in Infinity Vision, the way it's meant to be seen, on bigger, brighter, and more immersive screens.",
       "notes": [],
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-460-0-690-crop.jpg?v=b2e0ae0c39",
       "letterboxd_url": "https://letterboxd.com/film/avengers-doomsday/",
@@ -15893,10 +16027,10 @@
     {
       "title": "Behemoth!",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/behemoth/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/behemoth/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277389/",
       "year": "2026",
       "director": "Tony Gilroy",
       "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett",
@@ -15986,36 +16120,6 @@
       "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:45 AM",
-          "url": "https://drafthouse.com/nyc/show/behemoth",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:15 PM",
-          "url": "https://drafthouse.com/nyc/show/behemoth",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:00 PM",
-          "url": "https://drafthouse.com/nyc/show/behemoth",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:15 PM",
-          "url": "https://drafthouse.com/nyc/show/behemoth",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:30 PM",
-          "url": "https://drafthouse.com/nyc/show/behemoth",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "6:45 PM",
@@ -16315,12 +16419,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "1:15 PM",
-          "url": "https://www.filmlinc.org/films/bitter-christmas/",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "6:15 PM",
           "url": "https://www.filmlinc.org/films/bitter-christmas/",
           "label": ""
@@ -16397,11 +16495,25 @@
           "time": "8:15 PM",
           "url": "https://lowcinema.com/checkout/591bf94f-1f60-4dee-8836-896b7d59a022/",
           "label": ""
+        },
+        {
+          "date": "2026-12-22",
+          "time": "6:00 PM",
+          "url": "https://lowcinema.com/checkout/07878359-12dc-49be-ae44-5acae3890036/",
+          "label": ""
+        },
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM",
+          "url": "https://lowcinema.com/checkout/9969c7c4-0de4-4868-ae51-e47ae9a77608/",
+          "label": ""
         }
       ],
       "show_dates": [
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
       ],
       "date_start": "",
       "date_end": "",
@@ -16591,6 +16703,36 @@
     },
     {
       "title": "Carol",
+      "theater": "Nitehawk (Prospect Park)",
+      "url": "https://nitehawkcinema.com/prospectpark/showtimes/carol-12-16-26-900-pm/?date=today",
+      "status": "Now Playing",
+      "opens": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/showtimes/carol-12-16-26-900-pm/",
+      "year": "2015",
+      "director": "Todd Haynes",
+      "cast": "Cate Blanchett, Rooney Mara, Sarah Paulson, Kyle Chandler",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2026-12-16",
+          "time": "9:00 PM",
+          "url": "https://nitehawkcinema.com/prospectpark/purchase/24900910/",
+          "label": ""
+        }
+      ],
+      "show_dates": [
+        "2026-12-16"
+      ],
+      "date_start": "",
+      "date_end": "",
+      "description": "In an adaptation of Patricia Highsmith\u2019s seminal novel The Price of Salt , CAROL follows two women from very different backgrounds who find themselves in an unexpected love affair in 1950s New York. As conventional norms of the time challenge their undeniable attraction, an honest story emerges to reveal the resilience of the heart in the face of change. A young woman in her 20s, Therese Belivet (Rooney Mara), is a clerk working in a Manhattan department store and dreaming of a more fulfilling life when she meets Carol (Cate Blanchett), an alluring woman trapped in a loveless, convenient marriage. As an immediate connection sparks between them, the innocence of their first encounter dims and their connection deepens. While Carol breaks free from the confines of marriage, her husband (Kyle Chandler) begins to question her competence as a mother as her involvement with Therese and close relationship with her best friend Abby (Sarah Paulson) come to light.",
+      "notes": [],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/2/1/4/2/182142-carol-0-460-0-690-crop.jpg?v=41ac88b68e",
+      "letterboxd_url": "https://letterboxd.com/film/carol-2015/",
+      "letterboxd_rating": "4.0"
+    },
+    {
+      "title": "Carol",
       "theater": "Metrograph",
       "url": "https://metrograph.com/film/9999000056-carol-35mm/",
       "status": "Now Playing",
@@ -16598,7 +16740,7 @@
       "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31617",
       "year": "2015",
       "director": "Todd Haynes",
-      "cast": "Cate Blanchett, Rooney Mara, Kyle Chandler, Sarah Paulson, Jake Lacy",
+      "cast": "Cate Blanchett, Rooney Mara, Sarah Paulson, Kyle Chandler",
       "country": "",
       "showtimes": [
         {
@@ -16662,22 +16804,13 @@
       "url": "https://metrograph.com/film/9999004476-chinese-roulette/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31689",
+      "booking_url": "",
       "year": "1976",
       "director": "Rainer Werner Fassbinder",
       "cast": "Anna Karina, Margit Carstensen, Brigitte Mira, Ulli Lommel, Alexander Allerson, Volker Spengler",
       "country": "",
-      "showtimes": [
-        {
-          "date": "2026-12-17",
-          "time": "8:00 PM",
-          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31689",
-          "label": "35mm"
-        }
-      ],
-      "show_dates": [
-        "2026-12-17"
-      ],
+      "showtimes": [],
+      "show_dates": [],
       "date_start": "",
       "date_end": "",
       "description": "Fassbinder gives us the weekend getaway from hell in this suffocating chamber drama, in which unhappily and unfaithfully married couple Gerhard and Ariane Christ (Alexander Allerson and Margit Carstensen), intending to escape one another and their bitter disabled daughter, Angela (Andrea Schober), wind up in a family reunion, with lovers Anna Karina and Ulli Lommel in tow, at their country manse, where a vengeful Angela maneuvers the assembled parties into a round of the eponymous guessing game, designed to sow dissension and inflict maximum psychological torment. \u201cMore original and daring than anything I\u2019ve yet to see by filmmakers who call themselves avant-garde\u2026 A mysterious comedy of deliberate elegance\u2026 Camp lyricism of such density it becomes a lethal weapon.\u201d \u2014The New York Times",
@@ -17060,10 +17193,10 @@
     {
       "title": "Club Kid",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/club-kid/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/club-kid/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277391/",
       "year": "2026",
       "director": "Jordan Firstman",
       "cast": "Jordan Firstman, Cara Delvingne, Diego Calva, Kirby Howell-Baptiste, Reggie Absolom, Colleen Camp",
@@ -17184,12 +17317,6 @@
       "cast": "Jordan Firstman, Cara Delvingne, Diego Calva, Kirby Howell-Baptiste, Reggie Absolom, Colleen Camp",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:15 PM",
-          "url": "https://commerce.bam.org/booking/production/60357",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "6:50 PM",
@@ -17377,24 +17504,6 @@
       "cast": "Jordan Firstman, Reggie Absolom, Diego Calva, Cara Delevigne, Kirby Howell-Baptiste, Colleen Camp, Vicki Pepperdine, Nigil Whyte, Eldar Isgandarov, Saturn Risin9, Miss Benny, Alaska Riley",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:30 AM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/club-kid-in-35mm",
-          "label": "35mm"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:20 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/club-kid-in-35mm",
-          "label": "35mm"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:10 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/club-kid-in-35mm",
-          "label": "35mm"
-        },
         {
           "date": "2026-12-16",
           "time": "7:10 PM",
@@ -17669,30 +17778,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:00 PM",
-          "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
           "label": "Lower Manhattan"
@@ -17779,13 +17864,13 @@
           "date": "2026-12-18",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
@@ -17827,18 +17912,12 @@
           "date": "2026-12-19",
           "time": "9:15 AM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
           "time": "9:15 AM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/club-kid",
           "label": "Downtown Brooklyn"
         },
         {
@@ -17846,6 +17925,12 @@
           "time": "12:30 PM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
           "label": "Lower Manhattan"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "12:30 PM",
+          "url": "https://drafthouse.com/nyc/show/club-kid",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
@@ -17887,13 +17972,13 @@
           "date": "2026-12-20",
           "time": "9:15 AM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
           "time": "9:15 AM",
           "url": "https://drafthouse.com/nyc/show/club-kid",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
@@ -18915,7 +19000,7 @@
           "date": "2026-12-16",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/advance-screening-dune-part-three-70mm-insider-screening",
-          "label": "Advance Screenings \u00b7 Downtown Brooklyn"
+          "label": "Advance Screenings \u00b7 Downtown Brooklyn \u00b7 Sold out"
         },
         {
           "date": "2026-12-16",
@@ -18939,6 +19024,12 @@
           "date": "2026-12-17",
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Lower Manhattan"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "4:00 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Staten Island"
         },
         {
@@ -18946,12 +19037,6 @@
           "time": "4:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "4:00 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
@@ -18969,13 +19054,13 @@
           "date": "2026-12-17",
           "time": "5:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
           "time": "5:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
@@ -18999,13 +19084,13 @@
           "date": "2026-12-17",
           "time": "7:45 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
           "time": "7:45 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
@@ -19017,17 +19102,11 @@
           "date": "2026-12-17",
           "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-17",
-          "time": "9:15 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-17",
-          "time": "10:00 PM",
+          "time": "9:15 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
         },
@@ -19036,6 +19115,12 @@
           "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Staten Island"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "10:00 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-17",
@@ -19059,13 +19144,13 @@
           "date": "2026-12-18",
           "time": "7:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
           "time": "7:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-18",
@@ -19149,13 +19234,13 @@
           "date": "2026-12-18",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-18",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
@@ -19263,12 +19348,6 @@
           "date": "2026-12-18",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-18",
-          "time": "9:30 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
         },
         {
@@ -19276,6 +19355,12 @@
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Staten Island"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "9:30 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-18",
@@ -19563,18 +19648,12 @@
           "date": "2026-12-19",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-19",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-19",
-          "time": "10:00 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
         },
         {
@@ -19585,15 +19664,15 @@
         },
         {
           "date": "2026-12-19",
-          "time": "10:30 PM",
+          "time": "10:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-19",
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-19",
@@ -19603,7 +19682,7 @@
         },
         {
           "date": "2026-12-19",
-          "time": "10:45 PM",
+          "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
         },
@@ -19629,13 +19708,13 @@
           "date": "2026-12-20",
           "time": "7:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
           "time": "7:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-20",
@@ -19683,13 +19762,13 @@
           "date": "2026-12-20",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -19833,13 +19912,13 @@
           "date": "2026-12-20",
           "time": "7:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-20",
           "time": "7:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
@@ -19863,13 +19942,13 @@
           "date": "2026-12-20",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-20",
           "time": "9:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-20",
@@ -19965,13 +20044,13 @@
           "date": "2026-12-21",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-21",
@@ -20043,13 +20122,13 @@
           "date": "2026-12-21",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
@@ -20133,13 +20212,19 @@
           "date": "2026-12-21",
           "time": "9:45 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-21",
           "time": "9:45 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:30 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -20152,12 +20237,6 @@
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-21",
-          "time": "10:30 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-21",
@@ -20181,13 +20260,13 @@
           "date": "2026-12-22",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
           "time": "9:00 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -20211,7 +20290,7 @@
           "date": "2026-12-22",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
@@ -20223,7 +20302,7 @@
           "date": "2026-12-22",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
@@ -20235,13 +20314,13 @@
           "date": "2026-12-22",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
           "time": "1:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
@@ -20283,13 +20362,13 @@
           "date": "2026-12-22",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-22",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-22",
@@ -20385,12 +20464,6 @@
           "date": "2026-12-22",
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-22",
-          "time": "10:30 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Staten Island"
         },
         {
@@ -20398,6 +20471,12 @@
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Downtown Brooklyn"
+        },
+        {
+          "date": "2026-12-22",
+          "time": "10:30 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-22",
@@ -20439,13 +20518,13 @@
           "date": "2026-12-23",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -20511,13 +20590,13 @@
           "date": "2026-12-23",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
           "time": "4:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -20601,13 +20680,13 @@
           "date": "2026-12-23",
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2026-12-23",
           "time": "10:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-23",
@@ -20643,13 +20722,13 @@
           "date": "2026-12-24",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-24",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-24",
@@ -20685,13 +20764,13 @@
           "date": "2026-12-24",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-24",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-24",
@@ -20799,13 +20878,13 @@
           "date": "2026-12-26",
           "time": "8:00 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-26",
           "time": "8:00 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-26",
@@ -21159,25 +21238,25 @@
           "date": "2026-12-30",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2026-12-30",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Staten Island"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "2:15 PM",
+          "url": "https://drafthouse.com/nyc/show/dune-part-three",
+          "label": "Staten Island"
         },
         {
           "date": "2026-12-30",
           "time": "2:15 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
           "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-30",
-          "time": "2:15 PM",
-          "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Staten Island"
         },
         {
           "date": "2026-12-30",
@@ -21273,13 +21352,13 @@
           "date": "2027-01-01",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Downtown Brooklyn"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-01",
           "time": "2:30 PM",
           "url": "https://drafthouse.com/nyc/show/dune-part-three",
-          "label": "Lower Manhattan"
+          "label": "Downtown Brooklyn"
         },
         {
           "date": "2027-01-01",
@@ -21408,36 +21487,6 @@
       "letterboxd_rating": ""
     },
     {
-      "title": "Ebenezer",
-      "theater": "Alamo Drafthouse NYC",
-      "url": "https://drafthouse.com/nyc/show/ebenezer",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "https://drafthouse.com/nyc/show/ebenezer",
-      "year": "2026",
-      "director": "Ti West",
-      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Tramell Tillman, Ian McKellen, Andrea Riseborough",
-      "country": "",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:00 PM",
-          "url": "https://drafthouse.com/nyc/show/ebenezer",
-          "label": "Staten Island"
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "This November, Johnny Depp is Ebenezer Scrooge. The name you know, the story you don\u2019t. From Ti West, EBENEZER also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-      "notes": [],
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/4/0/0/5/2/1440052-ebenezer-2026-0-460-0-690-crop.jpg?v=f9a47d0baf",
-      "letterboxd_url": "https://letterboxd.com/film/ebenezer-2026/",
-      "letterboxd_rating": "3.2"
-    },
-    {
       "title": "Elf",
       "theater": "Alamo Drafthouse NYC",
       "url": "https://drafthouse.com/nyc/show/elf",
@@ -21489,7 +21538,7 @@
           "date": "2026-12-23",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/movie-party-elf-movie-party-sing-along",
-          "label": "Movie Parties \u00b7 Downtown Brooklyn"
+          "label": "Movie Parties \u00b7 Lower Manhattan"
         },
         {
           "date": "2026-12-23",
@@ -21501,7 +21550,7 @@
           "date": "2026-12-23",
           "time": "7:00 PM",
           "url": "https://drafthouse.com/nyc/show/movie-party-elf-movie-party-sing-along",
-          "label": "Movie Parties \u00b7 Lower Manhattan"
+          "label": "Movie Parties \u00b7 Downtown Brooklyn"
         },
         {
           "date": "2026-12-23",
@@ -21526,10 +21575,10 @@
     {
       "title": "Elsinore",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/elsinore/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/elsinore/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277396/",
       "year": "2026",
       "director": "Simon Stone",
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Monica Dolan, David Webber, David Rintoul",
@@ -21565,12 +21614,6 @@
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Monica Dolan, David Webber, David Rintoul",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://commerce.bam.org/booking/production/60269",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "7:20 PM",
@@ -21682,24 +21725,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "10:00 AM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/elsinore",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:40 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/elsinore",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:25 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/elsinore",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "6:10 PM",
           "url": "https://angelikafilmcenter.com/nyc/movies/elsinore",
           "label": "Open Captions"
@@ -21759,24 +21784,6 @@
       "cast": "Andrew Scott, Olivia Colman, Billie Piper, Monica Dolan, David Webber, David Rintoul",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/elsinore",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/elsinore",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:30 PM",
-          "url": "https://drafthouse.com/nyc/show/elsinore",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "9:45 PM",
@@ -21998,36 +22005,6 @@
       "notes": [
         "Presented in 35mm"
       ],
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-460-0-690-crop.jpg?v=7010402aeb",
-      "letterboxd_url": "https://letterboxd.com/film/eyes-wide-shut/",
-      "letterboxd_rating": "4.0"
-    },
-    {
-      "title": "Eyes Wide Shut",
-      "theater": "Alamo Drafthouse NYC",
-      "url": "https://drafthouse.com/nyc/show/queer-film-theory-101-eyes-wide-shut",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "https://drafthouse.com/nyc/show/queer-film-theory-101-eyes-wide-shut",
-      "year": "1999",
-      "director": "Stanley Kubrick",
-      "cast": "Tom Cruise, Nicole Kidman, Sydney Pollack, Marie Richardson, Rade \u0160erbed\u017eija, Todd Field",
-      "country": "",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "2:30 PM",
-          "url": "https://drafthouse.com/nyc/show/queer-film-theory-101-eyes-wide-shut",
-          "label": "Queer Film Theory 101 \u00b7 Downtown Brooklyn"
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "In IT\u2019S A WONDERFUL LIFE, Jimmy Stewart\u2019s George Bailey, at the height of his suicidal despair and panic, imagines a world in which he doesn\u2019t exist. Stanley Kubrick goes one step further in sending Tom Cruise down an odyssey of sexual confusion and paranoia to learn the true meaning of Christmas.\n\nAdapted from the Austrian short story Traumnovelle , Kubrick\u2019s final film peeks us into the privileged world of Dr. Bill Hartford and his wife Alice (Cruise and Nicole Kidman), two well-to-do attractive socialites who, by all accounts, have it made. In a marijuana-fueled argument, Alice reveals thoughts of infidelity that send Bill into an existential panic, leading to an absurdist walkabout through New York that involves \u2013 you guessed it \u2013 a mysterious sex cult run by a shrouded aristocracy.\n\nDid Kubrick make this to break up Cruise and Kidman\u2019s marriage? How much did he know about mysterious sex trafficking rings? Did Sydney Pollack originate the shirtless-in-suspenders look? Clearly, the film poses more questions than it answers. For certain, EYES WIDE SHUT is a brutally funny sexscapade that puts an ellipses at the end of Kubrick\u2019s storied career \u2013 and, most importantly \u2013 stands as a crucial text for our modern world. Fidelio!",
-      "notes": [],
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/1/7/51717-eyes-wide-shut-0-460-0-690-crop.jpg?v=7010402aeb",
       "letterboxd_url": "https://letterboxd.com/film/eyes-wide-shut/",
       "letterboxd_rating": "4.0"
@@ -22264,12 +22241,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "1:00 PM",
-          "url": "https://www.filmlinc.org/films/fatherland/",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "8:30 PM",
           "url": "https://www.filmlinc.org/films/fatherland/",
           "label": ""
@@ -22418,42 +22389,6 @@
       "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Owen Wilson, Blythe Danner",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:45 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:30 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://drafthouse.com/nyc/show/focker-in-law",
-          "label": "Staten Island"
-        },
         {
           "date": "2026-12-16",
           "time": "6:45 PM",
@@ -22715,17 +22650,10 @@
           "time": "2:00 PM",
           "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31563",
           "label": ""
-        },
-        {
-          "date": "2026-12-20",
-          "time": "7:20 PM",
-          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31591",
-          "label": ""
         }
       ],
       "show_dates": [
-        "2026-12-18",
-        "2026-12-20"
+        "2026-12-18"
       ],
       "date_start": "",
       "date_end": "",
@@ -22747,18 +22675,6 @@
       "cast": "Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka, Masami Nagasawa, Yuki Yamada",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/godzilla-minus-zero-minus-color",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:45 PM",
-          "url": "https://drafthouse.com/nyc/show/godzilla-minus-zero-minus-color",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "7:00 PM",
@@ -23056,10 +22972,10 @@
     {
       "title": "Hexed",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/hexed/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/hexed/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277395/",
       "year": "2026",
       "director": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "cast": "Tracey Ullman, Hailee Steinfeld, Walton Goggins, Rashida Jones, Jodie Foster, Stephen Fry",
@@ -23126,30 +23042,6 @@
       "cast": "Tracey Ullman, Hailee Steinfeld, Walton Goggins, Rashida Jones, Jodie Foster, Stephen Fry",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:45 AM",
-          "url": "https://drafthouse.com/nyc/show/hexed",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/hexed",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://drafthouse.com/nyc/show/hexed",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:30 PM",
-          "url": "https://drafthouse.com/nyc/show/hexed",
-          "label": "Staten Island"
-        },
         {
           "date": "2026-12-16",
           "time": "6:15 PM",
@@ -23359,18 +23251,6 @@
       "country": "",
       "showtimes": [
         {
-          "date": "2026-12-16",
-          "time": "11:00 AM",
-          "url": "https://drafthouse.com/nyc/show/i-play-rocky",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/i-play-rocky",
-          "label": "Staten Island"
-        },
-        {
           "date": "2026-12-17",
           "time": "11:00 AM",
           "url": "https://drafthouse.com/nyc/show/i-play-rocky",
@@ -23378,7 +23258,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-16",
         "2026-12-17"
       ],
       "date_start": "",
@@ -23576,24 +23455,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "11:00 AM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/ink",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:45 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/ink",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/ink",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "7:15 PM",
           "url": "https://angelikafilmcenter.com/nyc/movies/ink",
           "label": "Open Captions"
@@ -23725,18 +23586,6 @@
       "cast": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers",
       "country": "USA",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:35 AM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592643~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:15 PM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589469~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "3:50 PM",
@@ -24042,7 +23891,7 @@
       "url": "https://www.ifccenter.com/films/jean-michel-basquiat/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592645~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592658~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "year": "2026",
       "director": "Quinn Wilson and Viridiana Lieberman",
       "cast": "Jean-Michel Basquiat, Lisane Basquiat",
@@ -24186,36 +24035,6 @@
         "Sat Nov 21: Q&A w/ star Gemma Chan after 4:00 show!",
         "Sat Nov 21: Q&A w/ star Gemma Chan moderated by filmmaker Sean Wang ( DIDI ) after 6:50 show!"
       ],
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/1/5/8/1/1181581-josephine-2026-0-460-0-690-crop.jpg?v=db27ed760e",
-      "letterboxd_url": "https://letterboxd.com/film/josephine-2026/",
-      "letterboxd_rating": "4.0"
-    },
-    {
-      "title": "Josephine",
-      "theater": "Alamo Drafthouse NYC",
-      "url": "https://drafthouse.com/nyc/show/josephine",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "https://drafthouse.com/nyc/show/josephine",
-      "year": "2026",
-      "director": "Beth de Ara\u00fajo",
-      "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Phillip Ettinger",
-      "country": "USA",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "3:15 PM",
-          "url": "https://drafthouse.com/nyc/show/josephine",
-          "label": "Downtown Brooklyn"
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "Winner of the Grand Jury and Audience Prizes at the 2026 Sundance Film Festival, JOSEPHINE follows the psychological fallout after eight-year-old Josephine (Mason Reeves) witnesses a brutal crime in Golden Gate Park. As she acts out, her parents (Channing Tatum and Gemma Chan) struggle with helping their daughter cope while facing the moral responsibility of demanding justice in a world that\u2019s lost its innocence.",
-      "notes": [],
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/1/5/8/1/1181581-josephine-2026-0-460-0-690-crop.jpg?v=db27ed760e",
       "letterboxd_url": "https://letterboxd.com/film/josephine-2026/",
       "letterboxd_rating": "4.0"
@@ -24790,6 +24609,38 @@
       "letterboxd_rating": ""
     },
     {
+      "title": "Leviathan",
+      "theater": "Metrograph",
+      "url": "https://metrograph.com/film/9999005169-leviathan/",
+      "status": "Now Playing",
+      "opens": "",
+      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31800",
+      "year": "2014",
+      "director": "Andrey Zvyagintsev",
+      "cast": "Aleksey Serebryakov, Elena Lyadova, Vladimir Vdovichenkov, Roman Madyanov, Anna Ukolova, Aleksey Rozin",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-09",
+          "time": "5:30 PM",
+          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31800",
+          "label": ""
+        }
+      ],
+      "show_dates": [
+        "2027-01-09"
+      ],
+      "date_start": "",
+      "date_end": "",
+      "description": "Quick-tempered auto mechanic Nikolay Sergeyev (Aleksei Serebryakov) lives with his wife and teenage son in the coastal town of Pribrezhny, his family home enviably located on a plot of seaside land\u2014so enviably located, in fact, that the corrupt mayor (Roman Madyanov) has hatched a plan to buy it out from under Nikolay for a pittance of its worth, whether he\u2019s in the market to sell or not. So begins Zvyagintsev\u2019s gripping tale of venal power, impotent rage, and ultimate tragedy, drawing inspiration from the Book of Job, Heinrich von Kleist\u2019s novella Michael Kohlhaas, the 2004 bulldozer rampage of Marvin Heemeyer in Granby, Colorado, and, implicitly, the ongoing degradation of public life in Putin\u2019s Russia.",
+      "notes": [
+        "Introduction by director Andrey Zvyagintsev on Saturday, January 9th"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/8/4/2/5/188425-leviathan-0-460-0-690-crop.jpg?v=bef11afaa2",
+      "letterboxd_url": "https://letterboxd.com/film/leviathan-2014/",
+      "letterboxd_rating": "4.0"
+    },
+    {
       "title": "Leviticus",
       "theater": "BAM",
       "url": "https://www.bam.org/film/2026/leviticus",
@@ -24839,36 +24690,6 @@
       "poster": "",
       "letterboxd_url": "",
       "letterboxd_rating": ""
-    },
-    {
-      "title": "Little Women",
-      "theater": "Alamo Drafthouse NYC",
-      "url": "https://drafthouse.com/nyc/show/sad-girl-cinema-club-little-women-2019",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "https://drafthouse.com/nyc/show/sad-girl-cinema-club-little-women-2019",
-      "year": "2019",
-      "director": "Greta Gerwig",
-      "cast": "Saoirse Ronan, Emma Watson, Florence Pugh, Eliza Scanlen, Laura Dern, Timoth\u00e9e Chalamet",
-      "country": "",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:30 AM",
-          "url": "https://drafthouse.com/nyc/show/sad-girl-cinema-club-little-women-2019",
-          "label": "Sad Girl Cinema Club \u00b7 Downtown Brooklyn"
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "Having already once revolutionized the coming-of-age story with her debut LADY BIRD, Greta Gerwig has somehow outdone herself with this gorgeous and thoroughly original rendition of the beloved Louisa May Alcott classic. Bringing her effusive humor, authenticity, and irresistible warmth to the otherwise mannered Civil War-era New England, Gerwig's adaptation of LITTLE WOMEN breathes visceral new life into the March sisters \u2013 portraying them as unique, complicated, flawed, and astonishingly human. So human that you will leave the theater wanting to text Jo March and, for several reasons, this will not be a possibility.\n\nYou may also find it physically impossible not to chef's kiss at the cast, which is as close to pitch-perfect as it gets. Starring Saoirse Ronan as Jo, Emma Watson as Meg, Florence Pugh as Amy, and Eliza Scanlen as Beth, LITTLE WOMEN also features Laura Dern (!), Meryl Streep (!), Bob Odenkirk (!), and Timoth\u00e9e Chalamet as the dashing but lovelorn Laurie (!!!).\n\nSave for a fireworks show, sky-written ode, or Mount Rushmore-type situation, we cannot recommend this rich, heartrending wonder of a film anymore. Its timeless charm is sure to capture the hearts of little women (and men) everywhere.",
-      "notes": [],
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/r4/np/q5/te/mSmiB8XjUnR1GSIljuCPGsk0cwX-0-460-0-690-crop.jpg?v=b3f603929c",
-      "letterboxd_url": "https://letterboxd.com/film/little-women-2019/",
-      "letterboxd_rating": "4.2"
     },
     {
       "title": "Lost Highway",
@@ -25218,6 +25039,38 @@
     },
     {
       "title": "Minotaur",
+      "theater": "Metrograph",
+      "url": "https://metrograph.com/film/9999005165-minotaur/",
+      "status": "Now Playing",
+      "opens": "",
+      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31791",
+      "year": "2026",
+      "director": "Andrey Zvyagintsev",
+      "cast": "Dmitriy Mazurov, Iris Lebedeva, Varvara Shmykova, Juris \u017dagars, Anatoliy Belyy, Vladimir Friedman",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-08",
+          "time": "7:10 PM",
+          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31791",
+          "label": ""
+        }
+      ],
+      "show_dates": [
+        "2027-01-08"
+      ],
+      "date_start": "",
+      "date_end": "",
+      "description": "Drawing inspiration from the coolly controlled, slow-burn thrillers of Claude Chabrol, Zvyagintsev\u2019s most recent feature centers on Gleb (Dmitriy Mazurov), successful CEO of a transport country with all the domestic trappings to prove it, including his beautiful wife, Galina (Iris Lebedeva). But while in the midst of deciding which of his employees will be shipped off to fight in Ukraine, Gleb begins to suspect his wife\u2019s fidelity and, confronted with the thought that his perfectly manicured and maintained personal life may be a mere sham, contemplates desperate measures. \u201cThe most corrosive version of this material imaginable, less the tale of a good marriage gone awry than that of a rotten one getting worse, plus something more: an icy study in the mechanics, and the erotics, of corruption and power.\u201d \u2014The New Yorker",
+      "notes": [
+        "Q&A with director Andrey Zvyagintsev on Friday, January 8th"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-460-0-690-crop.jpg?v=e55e5e7945",
+      "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
+      "letterboxd_rating": "3.7"
+    },
+    {
+      "title": "Minotaur",
       "theater": "BAM",
       "url": "https://www.bam.org/film/2026/minotaur",
       "status": "Now Playing",
@@ -25228,12 +25081,6 @@
       "cast": "Dmitriy Mazurov, Iris Lebedeva, Varvara Shmykova, Juris \u017dagars, Anatoliy Belyy, Vladimir Friedman",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "3:50 PM",
-          "url": "https://commerce.bam.org/booking/production/60298",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "9:15 PM",
@@ -25339,12 +25186,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://www.filmlinc.org/films/minotaur/",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
           "time": "6:00 PM",
           "url": "https://www.filmlinc.org/films/minotaur/",
           "label": ""
@@ -25361,7 +25202,7 @@
       ],
       "date_start": "",
       "date_end": "",
-      "description": "Russian corporate executive Gleb (Dmitriy Mazurov) is under siege on all fronts: haunted by suspicions that his wife is unfaithful and facing a demand to draft a quota of employees for war. Though he\u2019s desperate to keep his hands clean, his struggle to reassert control accelerates toward violence. Loosely based on Claude Chabrol\u2019s 1969 film The Unfaithful Wife , this new feature by veteran, exiled Russian filmmaker Andrey Zvyagintsev ( Loveless , Leviathan ) won the Grand Prix and Cannes Soundtrack Award at the 79th Cannes Film Festival in May.",
+      "description": "Drawing inspiration from the coolly controlled, slow-burn thrillers of Claude Chabrol, Zvyagintsev\u2019s most recent feature centers on Gleb (Dmitriy Mazurov), successful CEO of a transport country with all the domestic trappings to prove it, including his beautiful wife, Galina (Iris Lebedeva). But while in the midst of deciding which of his employees will be shipped off to fight in Ukraine, Gleb begins to suspect his wife\u2019s fidelity and, confronted with the thought that his perfectly manicured and maintained personal life may be a mere sham, contemplates desperate measures. \u201cThe most corrosive version of this material imaginable, less the tale of a good marriage gone awry than that of a rotten one getting worse, plus something more: an icy study in the mechanics, and the erotics, of corruption and power.\u201d \u2014The New Yorker",
       "notes": [],
       "poster": "https://a.ltrbxd.com/resized/film-poster/7/6/3/3/3/9/763339-minotaur-2026-0-460-0-690-crop.jpg?v=e55e5e7945",
       "letterboxd_url": "https://letterboxd.com/film/minotaur-2026/",
@@ -25633,18 +25474,12 @@
       "url": "https://www.ifccenter.com/films/naza/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592650~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592654~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "year": "2026",
       "director": "Yuval Abraham, Rachel Szor",
       "cast": "Yuval Abraham, Benjamin Netanyahu",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "12:55 PM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592650~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "5:35 PM",
@@ -25655,6 +25490,12 @@
           "date": "2026-12-16",
           "time": "9:50 PM",
           "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592657~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+          "label": ""
+        },
+        {
+          "date": "2026-12-17",
+          "time": "12:55 PM",
+          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592669~8722a542-64c1-4c0b-af02-c3e8a239d769&",
           "label": ""
         },
         {
@@ -26060,36 +25901,6 @@
       "letterboxd_rating": "4.0"
     },
     {
-      "title": "Once Upon a Time in Harlem",
-      "theater": "Film at Lincoln Center",
-      "url": "https://www.filmlinc.org/films/once-upon-a-time-in-harlem/",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "",
-      "year": "2026",
-      "director": "David Greaves",
-      "cast": "Aaron Douglas, Richard Bruce Nugent, Ernest Crichlow, Eubie Blake, Leigh Whipper, Arna Bontemps",
-      "country": "USA",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "3:30 PM",
-          "url": "https://www.filmlinc.org/films/once-upon-a-time-in-harlem/",
-          "label": ""
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "August 1972: A reunion of Harlem Renaissance luminaries is held at Duke Ellington\u2019s St. Nicholas Ave. townhouse. Though many of these figures haven\u2019t seen each other in 50 years, sharp memories, vigorous debates, and unsettled scores soon flow through this stunner of a cocktail party, which features (among others): artists Romare Bearden, Aaron Douglas, and Richard Bruce Nugent; composer Eubie Blake; poet Arna Bontemps; photographer James Van Der Zee; and activists Richard B. Moore and Louise Patterson. After organizing and shooting this extraordinary gathering, filmmaker William Greaves (SYMBIOPSYCHOTAXIPLASM: TAKE ONE) was unable to complete the film before his death in 2014. One of the cameramen that day was his son David, who expertly reshaped this never-before-seen, newly-restored footage into \u201ca film for the ages\u2026one of the greatest cinematic works of creative nonfiction that I\u2019ve ever seen.\u201d \u2013 Richard Brody, The New Yorker",
-      "notes": [],
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/4/4/1464844-once-upon-a-time-in-harlem-0-460-0-690-crop.jpg?v=fd01dec086",
-      "letterboxd_url": "https://letterboxd.com/film/once-upon-a-time-in-harlem/",
-      "letterboxd_rating": "4.0"
-    },
-    {
       "title": "Once Upon A Time In The West",
       "theater": "Metrograph",
       "url": "https://metrograph.com/film/9999001482-once-upon-a-time-in-the-west/",
@@ -26176,10 +25987,10 @@
     {
       "title": "Paper Tiger",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/paper-tiger/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/paper-tiger/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277393/",
       "year": "2026",
       "director": "James Gray",
       "cast": "Adam Driver, Scarlett Johansson, Miles Teller",
@@ -26330,24 +26141,6 @@
       "cast": "Adam Driver, Scarlett Johansson, Miles Teller",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "12:45 PM",
-          "url": "https://drafthouse.com/nyc/show/paper-tiger",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:45 PM",
-          "url": "https://drafthouse.com/nyc/show/paper-tiger",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:00 PM",
-          "url": "https://drafthouse.com/nyc/show/paper-tiger",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "7:15 PM",
@@ -26617,18 +26410,12 @@
       "url": "https://metrograph.com/film/9999003669-poetry/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31679",
+      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31765",
       "year": "2010",
       "director": "Lee Chang-dong",
       "cast": "Yoon Jeong-hee, David Lee, Kim Hee-ra, Ahn Nae-sang, Kim Yong-taek, Park Myung-shin",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:10 PM",
-          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31679",
-          "label": ""
-        },
         {
           "date": "2026-12-21",
           "time": "3:30 PM",
@@ -26637,7 +26424,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-16",
         "2026-12-21"
       ],
       "date_start": "",
@@ -26654,18 +26440,12 @@
       "url": "https://www.ifccenter.com/films/possible-love/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592646~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592665~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "year": "2026",
       "director": "Lee Chang-dong",
       "cast": "Jeon Do-yeon, Sul Kyung-gu, Zo In-sung, Cho Yeo-jeong",
       "country": "South Korea",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:05 AM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592646~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
         {
           "date": "2026-12-17",
           "time": "11:05 AM",
@@ -26716,7 +26496,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
@@ -26830,42 +26609,6 @@
       "letterboxd_rating": "4.3"
     },
     {
-      "title": "Project Hail Mary",
-      "theater": "Alamo Drafthouse NYC",
-      "url": "https://drafthouse.com/nyc/show/project-hail-mary",
-      "status": "Now Playing",
-      "opens": "",
-      "booking_url": "https://drafthouse.com/nyc/show/project-hail-mary",
-      "year": "2026",
-      "director": "Phil Lord & Chris Miller",
-      "cast": "Ryan Gosling, James Ortiz, Sandra H\u00fcller, Lionel Boyce, Milana Vayntrub, Ken Leung",
-      "country": "",
-      "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:15 AM",
-          "url": "https://drafthouse.com/nyc/show/project-hail-mary",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://drafthouse.com/nyc/show/project-hail-mary",
-          "label": "Staten Island"
-        }
-      ],
-      "show_dates": [
-        "2026-12-16"
-      ],
-      "date_start": "",
-      "date_end": "",
-      "description": "Based on Andy Weir\u02bcs ( The Martian ) novel of the same name, PROJECT HAIL MARY is an exhilarating space adventure set in the near future. Ryland Grace (Ryan Gosling), a school-teacher-turned-astronaut, wakes up from a coma, alone, on a space station with no memory of who he is or his mission. His memory returns in bursts, and he pieces together that he was sent to the Tau Ceti solar system, 12 light-years from Earth, to reverse the impact of a space event that had already hurled our planet into the early stages of an Ice Age. As details of the mission unravel, Grace must call on all of his scientific training and sheer ingenuity, but he might not have to do it alone\u2026",
-      "notes": [],
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/1/2/8/8/611288-project-hail-mary-0-460-0-690-crop.jpg?v=ac31b6ec03",
-      "letterboxd_url": "https://letterboxd.com/film/project-hail-mary/",
-      "letterboxd_rating": "4.3"
-    },
-    {
       "title": "Ray Gunn",
       "theater": "Paris Theater",
       "url": "https://www.paristheaternyc.com/film/ray-gunn-paris",
@@ -26920,18 +26663,6 @@
       "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Alan Tudyk, Matt Berry, Bobby Cannavale, Michael Chernus, Kether Donohue, Michelle Rodriguez, Aasif Mandvi, Matt Jones, Kathryn Hunter, John Ratzenberger, Justin Peck, Patton Oswalt",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:45 AM",
-          "url": "https://drafthouse.com/nyc/show/ray-gunn",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://drafthouse.com/nyc/show/ray-gunn",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "9:30 PM",
@@ -27027,18 +26758,12 @@
       "url": "https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31680",
+      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31690",
       "year": "1993",
       "director": "Haruki Kadokawa",
       "cast": "Yumi Adachi, Shinobu Otake, Tsunehiko Watase, Yuta Yamazaki, Mitsuko Kusabue, Toki Shiozawa",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31680",
-          "label": ""
-        },
         {
           "date": "2026-12-17",
           "time": "5:45 PM",
@@ -27053,7 +26778,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-24"
       ],
@@ -27098,10 +26822,10 @@
     {
       "title": "Rose",
       "theater": "IFC Center",
-      "url": "https://www.ifccenter.com/films/rose-open-captioning/",
+      "url": "https://www.ifccenter.com/films/rose/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593183~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591375~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "year": "2026",
       "director": "Markus Schleinzer",
       "cast": "Sandra H\u00fcller, Emmanuel Macchia, Valentin Campagne",
@@ -27111,18 +26835,6 @@
           "date": "2026-12-15",
           "time": "7:15 PM",
           "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591375~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "11:00 AM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592644~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:30 PM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591313~8722a542-64c1-4c0b-af02-c3e8a239d769&",
           "label": ""
         },
         {
@@ -27436,8 +27148,8 @@
       "date_end": "",
       "description": "We only imagine and invent ourselves.\n\nOscar\u00ae nominee Sandra H\u00fcller ( Anatomy of a Fall , The Zone of Interest ) takes on her most powerful role yet in ROSE, writer-director Markus Schleinzer\u2019s transcendent new film.\n\nIn 17th century Germany, a mysterious soldier arrives in an isolated village, laying claim to an abandoned farmstead with the intent to settle down. Unbeknownst to the residents, this outsider is Rose, born a woman yet living as a man. Upon moving in and resolutely taming the land, he realizes the sole way to secure his position is to marry into the community. Yet taking a wife (Caro Braun) gives rise to suspicions even as they grow close, propelling events towards a reckoning.\n\nMeticulously rendered in stunning black-and-white, ROSE transports us to a world unlike any other to convey the universal value of personal freedom. In her Silver Bear-winning star turn, Sandra H\u00fcller embodies a self-defining protagonist whose profound fluidity and humanity resonates through the past and into the present. Matching this emphatic performance with exquisite technique, Austria\u2019s Best International Feature Film entry to the 99th Academy Awards\u00ae is a boundary-breaking fable from a true craftsman.\n\nOfficial Austrian submission, Academy Awards.",
       "notes": [
-        "Please note that there are additional showtimes of ROSE that screen without open captions (on-screen display of dialogue and sounds). For those showtimes, click here.",
-        "Please note that there are additional showtimes of ROSE that screen with open captions (on-screen display of dialogue and sounds). For those showtimes, click here."
+        "Please note that there are additional showtimes of ROSE that screen with open captions (on-screen display of dialogue and sounds). For those showtimes, click here.",
+        "Please note that there are additional showtimes of ROSE that screen without open captions (on-screen display of dialogue and sounds). For those showtimes, click here."
       ],
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/6/3/5/0/7/1063507-rose-2026-0-460-0-690-crop.jpg?v=b2291a7e52",
       "letterboxd_url": "https://letterboxd.com/film/rose-2026/",
@@ -27472,7 +27184,7 @@
       "opens": "",
       "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31817",
       "year": "1990",
-      "director": "Kent Jones",
+      "director": "Robert Kramer",
       "cast": "",
       "country": "",
       "showtimes": [
@@ -27913,18 +27625,6 @@
       "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon, Jon Bernthal",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "1:30 PM",
-          "url": "https://drafthouse.com/nyc/show/spider-man-brand-new-brand-new-day",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:45 PM",
-          "url": "https://drafthouse.com/nyc/show/spider-man-brand-new-brand-new-day",
-          "label": "Staten Island"
-        },
         {
           "date": "2026-12-16",
           "time": "6:00 PM",
@@ -28539,36 +28239,6 @@
       "showtimes": [
         {
           "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/the-debut-in-35mm",
-          "label": "35mm"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:40 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/the-debut",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:00 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/the-debut-in-35mm",
-          "label": "35mm"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:15 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/the-debut",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:30 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/the-debut-in-35mm",
-          "label": "35mm"
-        },
-        {
-          "date": "2026-12-16",
           "time": "6:00 PM",
           "url": "https://angelikafilmcenter.com/nyc/movies/the-debut",
           "label": "Open Captions"
@@ -28703,7 +28373,7 @@
           "date": "2026-12-18",
           "time": "7:00 PM",
           "url": "https://angelikafilmcenter.com/nyc/movies/the-debut-in-35mm",
-          "label": "35mm \u00b7 Introduction prior to the screening"
+          "label": "35mm \u00b7 Sold out"
         },
         {
           "date": "2026-12-18",
@@ -28787,7 +28457,7 @@
           "date": "2026-12-19",
           "time": "7:30 PM",
           "url": "https://angelikafilmcenter.com/nyc/movies/the-debut-in-35mm",
-          "label": "35mm \u00b7 Q&A to follow the screening"
+          "label": "35mm \u00b7 Sold out"
         },
         {
           "date": "2026-12-19",
@@ -29584,10 +29254,10 @@
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/the-further-mis-adventures-of-cliff-booth/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/the-further-mis-adventures-of-cliff-booth/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277390/",
       "year": "2026",
       "director": "David Fincher",
       "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller",
@@ -29841,24 +29511,12 @@
       "url": "https://www.ifccenter.com/films/the-history-of-concrete/",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592647~8722a542-64c1-4c0b-af02-c3e8a239d769&",
+      "booking_url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592652~8722a542-64c1-4c0b-af02-c3e8a239d769&",
       "year": "2026",
       "director": "John Wilson",
       "cast": "John Wilson, Michael Imperioli, Jack Macco, Nathan Fielder, Timoth\u00e9e Chalamet, Josh Safdie",
       "country": "USA",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:50 AM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592647~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:00 PM",
-          "url": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592648~8722a542-64c1-4c0b-af02-c3e8a239d769&",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "3:10 PM",
@@ -30023,13 +29681,13 @@
           "date": "2027-01-30",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/the-history-of-concrete",
-          "label": "Staten Island"
+          "label": "Lower Manhattan"
         },
         {
           "date": "2027-01-30",
           "time": "11:30 AM",
           "url": "https://drafthouse.com/nyc/show/the-history-of-concrete",
-          "label": "Lower Manhattan"
+          "label": "Staten Island"
         }
       ],
       "show_dates": [
@@ -30087,24 +29745,6 @@
       "cast": "",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/the-holiday-20th-anniversary",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "11:30 AM",
-          "url": "https://drafthouse.com/nyc/show/the-holiday-20th-anniversary",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:15 PM",
-          "url": "https://drafthouse.com/nyc/show/the-holiday-20th-anniversary",
-          "label": "Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "6:45 PM",
@@ -30178,10 +29818,10 @@
     {
       "title": "The Hunger Games: Sunrise on the Reaping",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/the-hunger-games-sunrise-on-the-reaping/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/the-hunger-games-sunrise-on-the-reaping/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277394/",
       "year": "2026",
       "director": "Francis Lawrence",
       "cast": "Joseph Zada, Jennifer Lawrence, Mckenna Grace, Ralph Fiennes, Elle Fanning, Jesse Plemons, Kieran Culkin, Maya Hawke, Glenn Close, Lili Taylor",
@@ -30374,60 +30014,6 @@
       "cast": "Joseph Zada, Jennifer Lawrence, Mckenna Grace, Ralph Fiennes, Elle Fanning, Jesse Plemons, Kieran Culkin, Maya Hawke, Glenn Close, Lili Taylor",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:45 AM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "11:15 AM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:15 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:15 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:30 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:30 PM",
-          "url": "https://drafthouse.com/nyc/show/the-hunger-games-sunrise-on-the-reaping",
-          "label": "Downtown Brooklyn"
-        },
         {
           "date": "2026-12-16",
           "time": "6:15 PM",
@@ -31478,24 +31064,6 @@
       "country": "",
       "showtimes": [
         {
-          "date": "2026-12-16",
-          "time": "1:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-odyssey",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "2:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-odyssey",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://drafthouse.com/nyc/show/the-odyssey",
-          "label": "Staten Island"
-        },
-        {
           "date": "2026-12-17",
           "time": "12:15 PM",
           "url": "https://drafthouse.com/nyc/show/the-odyssey",
@@ -31503,7 +31071,6 @@
         }
       ],
       "show_dates": [
-        "2026-12-16",
         "2026-12-17"
       ],
       "date_start": "",
@@ -31517,10 +31084,10 @@
     {
       "title": "The Only Living Pickpocket in New York",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/the-only-living-pickpocket-in-new-york/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/the-only-living-pickpocket-in-new-york/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277392/",
       "year": "2026",
       "director": "Noah Segan",
       "cast": "John Turturro, Giancarlo Esposito, Will Price, Tatiana Maslany, Victoria Moroles, Steve Buscemi",
@@ -31663,6 +31230,39 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BZDVjYWMyYjUtMDYwMy00NWRiLThhMWItODI3MDBiNmM1ZTQ4XkEyXkFqcGc@._V1_UX460_.jpg",
       "letterboxd_url": "",
       "letterboxd_rating": ""
+    },
+    {
+      "title": "The Return",
+      "theater": "Metrograph",
+      "url": "https://metrograph.com/film/9999005168-the-return/",
+      "status": "Now Playing",
+      "opens": "",
+      "booking_url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31799",
+      "year": "2003",
+      "director": "Andrey Zvyagintsev",
+      "cast": "Vladimir Garin, Konstantin Lavronenko, Nataliya Vdovina, Ivan Dobronravov, Lazar Dubovik, Lyubov Kazakova",
+      "country": "",
+      "showtimes": [
+        {
+          "date": "2027-01-09",
+          "time": "2:35 PM",
+          "url": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31799",
+          "label": "35mm"
+        }
+      ],
+      "show_dates": [
+        "2027-01-09"
+      ],
+      "date_start": "",
+      "date_end": "",
+      "description": "Winner of the Golden Lion at the 60th Venice International Film Festival\u2014a rare thing indeed for a feature debut\u2014The Return stars Vladimir Garin and Ivan Dobronravov as two young brothers, Andrei and Ivan, whose existences are upended by the unexpected and unexplained reappearance of their father (Konstantin Lavronenko), returning after an absence of a dozen years to drag the boys on a road trip that lacks any clear destination or purpose. A marvel of sustained slow-burn suspense, ingenious structure, and focused performance, and one of the more auspicious first films of the last quarter century. \u201cMoves with the simplicity\u2014calm, chiselled, and suggestive\u2014of a fable.\u201d \u2014The New Yorker",
+      "notes": [
+        "Q&A with director Andrey Zvyagintsev on Saturday, January 9th",
+        "Presented in 35mm"
+      ],
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/5/1/9/45519-the-return-0-460-0-690-crop.jpg?v=ddad77d216",
+      "letterboxd_url": "https://letterboxd.com/film/the-return/",
+      "letterboxd_rating": "4.2"
     },
     {
       "title": "The River",
@@ -31817,18 +31417,6 @@
       "cast": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini, Valeria Bruni Tedeschi, Gabriella Telegrafo, Alessandro Carbonara",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "11:45 AM",
-          "url": "https://drafthouse.com/nyc/show/the-spiral",
-          "label": "Fantastic Fest Presents \u00b7 Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:15 PM",
-          "url": "https://drafthouse.com/nyc/show/the-spiral",
-          "label": "Fantastic Fest Presents \u00b7 Lower Manhattan"
-        },
         {
           "date": "2026-12-16",
           "time": "6:15 PM",
@@ -32534,7 +32122,7 @@
     {
       "title": "Violent Night 2",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/violent-night-2/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/violent-night-2/?date=today",
       "status": "Now Playing",
       "opens": "",
       "booking_url": "",
@@ -32573,42 +32161,6 @@
       "cast": "David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "12:00 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:15 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Downtown Brooklyn"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "12:30 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:00 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Staten Island"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:30 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Lower Manhattan"
-        },
-        {
-          "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://drafthouse.com/nyc/show/violent-night-2",
-          "label": "Downtown Brooklyn"
-        },
         {
           "date": "2026-12-16",
           "time": "6:30 PM",
@@ -32700,10 +32252,10 @@
     {
       "title": "Wild Horse Nine",
       "theater": "Nitehawk (Prospect Park)",
-      "url": "https://nitehawkcinema.com/prospectpark/movies/wild-horse-nine/?date=yesterday",
+      "url": "https://nitehawkcinema.com/prospectpark/movies/wild-horse-nine/?date=today",
       "status": "Now Playing",
       "opens": "",
-      "booking_url": "",
+      "booking_url": "https://nitehawkcinema.com/prospectpark/purchase/25277399/",
       "year": "2026",
       "director": "Martin McDonagh",
       "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo, Ail\u00edn Salas, Tom Waits, Parker Posey",
@@ -32739,12 +32291,6 @@
       "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo, Ail\u00edn Salas, Tom Waits, Parker Posey",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "4:00 PM",
-          "url": "https://commerce.bam.org/booking/production/60333",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "6:40 PM",
@@ -32932,24 +32478,6 @@
       "cast": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo, Ail\u00edn Salaswith, Tom Waits and Parker Posey",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "10:40 AM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/wild-horse-nine",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "1:25 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/wild-horse-nine",
-          "label": ""
-        },
-        {
-          "date": "2026-12-16",
-          "time": "4:10 PM",
-          "url": "https://angelikafilmcenter.com/nyc/movies/wild-horse-nine",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "8:50 PM",
@@ -33249,12 +32777,6 @@
       "cast": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott, Lance Oppenheim",
       "country": "",
       "showtimes": [
-        {
-          "date": "2026-12-16",
-          "time": "3:45 PM",
-          "url": "https://commerce.bam.org/booking/production/60285",
-          "label": ""
-        },
         {
           "date": "2026-12-16",
           "time": "7:15 PM",
